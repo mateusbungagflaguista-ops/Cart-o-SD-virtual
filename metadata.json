@@ -1,0 +1,20 @@
+{
+  "name": "V-SD 500GB Pro Virtualizer",
+  "short_name": "V-SD Pro",
+  "description": "Interface de gerenciamento de armazenamento virtual de 500GB com criptografia de nível militar e funcionamento offline.",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2911/2911043.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#020617",
+  "background_color": "#020617",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
